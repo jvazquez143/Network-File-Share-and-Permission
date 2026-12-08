@@ -6,7 +6,7 @@ Purpose:
 In the work force we at times have to share files with the team to share information to get the task completed in a timely matter. To allow for a smooth disbursement of information, we can create files and share them with team members, and allowing access to the files to read and alter the document. We can also allow for the file to be read only to prevent information change. We can even deny access to certain users or groups to keep the information private. 
 <img width="1800" height="676" alt="image" src="https://github.com/user-attachments/assets/9424524b-85be-4e9a-a291-9f1a5672b26c" />
 
-Prerequisite: 
+Prerequisites: 
 
 1: Have a Google account 
 
