@@ -27,12 +27,11 @@ In the top right corner you can see the "share button" clicking that button will
 
 <img width="355" height="155" alt="AdobeExpressPhotos_c76af2d6bed8426fad4965c9e596f380_CopyEdited" src="https://github.com/user-attachments/assets/88980897-9376-4007-a4e0-d4b662b8aa43" />
 <img width="534" height="427" alt="AdobeExpressPhotos_17162b74a7e44cbc8a3a004452cf2dd4_CopyEdited" src="https://github.com/user-attachments/assets/3a801f8a-1999-4a32-964c-dfb495c9016d" />
-<img width="519" height="527" alt="AdobeExpressPhotos_35ba33701826443a876ba184ec767ef7_CopyEdited" src="https://github.com/user-attachments/assets/6b9831d5-c9ee-4a4c-9087-8ae978c237b1" />
 
 
 Under the section that says General Access you can change whether the person you are giving access too has full access and can edit, just view the access, or not have any access. 
 
-<img width="530" height="188" alt="AdobeExpressPhotos_afa9a69205e448e2be381d2b2f033b22_CopyEdited" src="https://github.com/user-attachments/assets/24399197-48aa-4047-8128-9c3eb518fd15" />
+<img width="519" height="527" alt="AdobeExpressPhotos_35ba33701826443a876ba184ec767ef7_CopyEdited" src="https://github.com/user-attachments/assets/6b9831d5-c9ee-4a4c-9087-8ae978c237b1" />
 
 You will also be able to see when people are looking at the document or making changes to the documents. 
 
